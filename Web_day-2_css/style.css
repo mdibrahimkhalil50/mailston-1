@@ -1,0 +1,13 @@
+h2{
+    color:crimson;
+    background-color:limegreen;
+    width:1000px;
+}
+ol{
+    color:darkmagenta;
+    background-color:lightpink;
+    font-size:25px;
+    font-weight:bold;
+    width:50%;
+    border:2px solid black;
+}
