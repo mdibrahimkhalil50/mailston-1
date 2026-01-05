@@ -1,0 +1,22 @@
+nav li a{
+    text-decoration:none;
+}
+nav li:hover{
+    background-color:aqua;
+}
+#corner{
+    float:right;
+}
+nav li {
+    list-style: none;
+    margin:20px;
+    display:inline;
+}
+footer{
+    text-align:center;
+    margin-top:20px;
+}
+#picture{
+    width:100%;
+    height:auto;
+}
